@@ -16,6 +16,16 @@ This repository is set up as a foundation for testing agentic coding tools. It i
 - **GitHub Actions** - CI pipeline with automated testing and deployment
 - **GitHub Pages** - Automatic deployment on push to main
 
+## 🏗️ Architecture
+
+For a detailed breakdown of every component and page in `src/`, see **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**.
+
+It covers:
+- The entry point and application root (`main.tsx`, `App.tsx`)
+- All three pages: **Home**, **Dashboard**, **GettingStarted**
+- All nine reusable components with their props, state, and side-effects
+- Routing, styling conventions, testing strategy, and a full component dependency map
+
 ## 😄 A Joke for Our AI Overlords
 
 Why did the AI go to school? Because it wanted to improve its learning model! 🤖
@@ -59,6 +69,8 @@ npm run dev
 ├── .github/
 │   └── workflows/
 │       └── ci.yml          # CI/CD pipeline
+├── docs/
+│   └── ARCHITECTURE.md     # Component & page reference
 ├── public/
 │   └── vite.svg            # Favicon
 ├── src/
@@ -71,10 +83,21 @@ npm run dev
 │   │   ├── FeatureCard.test.tsx
 │   │   ├── Header.tsx      # Page header
 │   │   ├── Header.css
-│   │   └── Header.test.tsx
+│   │   ├── Header.test.tsx
+│   │   ├── LocationCard.tsx
+│   │   ├── Navbar.tsx
+│   │   ├── QuoteCard.tsx
+│   │   ├── TimeCard.tsx
+│   │   ├── TimeCard.test.tsx
+│   │   ├── TodoList.tsx
+│   │   └── WeatherCard.tsx
+│   ├── pages/
+│   │   ├── Dashboard.tsx   # Personal dashboard
+│   │   ├── GettingStarted.tsx
+│   │   └── Home.tsx        # Landing page
 │   ├── test/
 │   │   └── setup.ts        # Test configuration
-│   ├── App.tsx             # Main application
+│   ├── App.tsx             # Main application + routing
 │   ├── App.css
 │   ├── main.tsx            # Entry point
 │   └── index.css           # Global styles
