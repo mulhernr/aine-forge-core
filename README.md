@@ -18,7 +18,7 @@ This repository is set up as a foundation for testing agentic coding tools. It i
 
 ## 😄 A Joke for Our AI Overlords
 
-Why did the AI go to school? Because it wanted to improve its learning model! 🤖
+Why do agentic coding tools never get tired? Because they don't need to `sleep()` — they just `await` the next task! 🤖
 
 ## 🛠️ Getting Started
 
@@ -161,8 +161,8 @@ What did the agentic coding tool say when it finished the task early?
 
 ---
 
-## 🤣 One Final Joke
+## 🤔 One More Joke
 
-How many developers does it take to change a light bulb?
+Why did the React component go to therapy?
 
-None, that's a hardware problem! 💡
+Because it had too many state issues and couldn't handle its props! 😄
