@@ -5,6 +5,7 @@ import Navbar from './components/Navbar'
 import Home from './pages/Home'
 import Dashboard from './pages/Dashboard'
 import GettingStarted from './pages/GettingStarted'
+import HealthCheckPage from './pages/HealthCheckPage'
 import './App.css'
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/getting-started" element={<GettingStarted />} />
+          <Route path="/health" element={<HealthCheckPage />} />
         </Routes>
 
         <footer className="footer">
